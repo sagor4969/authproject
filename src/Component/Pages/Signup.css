@@ -1,0 +1,94 @@
+/* পুরো পেজ center করার জন্য */
+.signUp-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* form box */
+.form-container {
+    width: 350px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* title */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* message */
+.message-title {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: green;
+}
+
+/* label */
+.form-container label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #444;
+}
+
+/* input field */
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* input focus effect */
+.form-container input:focus,
+.form-container select:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* button */
+.form-container button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    background: #667eea;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* hover effect */
+.form-container button:hover {
+    background: #5a67d8;
+}
+
+/* disabled button */
+.form-container button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* responsive */
+@media (max-width: 400px) {
+    .form-container {
+        width: 90%;
+        padding: 20px;
+    }
+}
